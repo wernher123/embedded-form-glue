@@ -4,11 +4,11 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
-    "@lyracom/embedded-form-glue": "^0.3.4",
+    "@lyracom/embedded-form-glue": "^1.0.0",
     "axios": "^0.21.4",
     "crypto-js": "^4.1.1",
     "vue": "^2.6.6"
